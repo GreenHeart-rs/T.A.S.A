@@ -291,11 +291,11 @@ const ic = {
 const cards = [
   {t:'Sveže voće i povrće', d:'Domaće i egzotično voće, sezonsko povrće i zelen.', img:'pomorandze.jpg'},
   {t:'Novopazarski program', d:'Mantije, pite, ćevapi, torte, tulumbe, hurmašice, baklave.', img:'pite.jpg'},
-  {t:'Mlečni proizvodi', d:'Sir, kajmak, jogurt i mleko za svaki dan.', svg:ic.milk, c:'#e3effb'},
-  {t:'Smrznuta peciva', d:'Kifle, kroasani i peciva koja samo ispečete kod kuće.', svg:ic.bread, c:'#fff1cc'},
-  {t:'Bezglutenski proizvodi', d:'Izbor proizvoda bez glutena za posebnu ishranu.', svg:ic.wheat, c:'#fdf1d6'},
-  {t:'Zdrava hrana', d:'Orah, lešnik, pistać i drugi orašasti plodovi.', svg:ic.nut, c:'#f3e6d6'},
-  {t:'Kandirani program', d:'Kandirano voće i slatki dodaci za kolače.', svg:ic.candy, c:'#ffe3dc'},
+  {t:'Mlečni proizvodi', d:'Misgulmlek: mleko, jogurt, pavlaka, kajmak, sitan sir, somborski šajt, trapist, dimljeni kačkavalj, urnebes.', img:'mlecni.jpg'},
+  {t:'Smrznuta peciva', d:'Pekara San: kroasani, kroasan krem, Žu Žu, mini pite sa sirom i mesom, rolnice višnja, mini pizza, rol viršlice.', img:'peciva.jpg'},
+  {t:'Bezglutenski proizvodi', d:'Aleksandrija: brašno od pirinča, heljde i prosa, palenta, dvopek, prezle, heljda, grickalice, keks i vanilice bez glutena.', img:'bezglutenski.jpg'},
+  {t:'Zdrava hrana', d:'Orah, lešnik, badem, kikiriki, indijski orah sirovi i pečeni, integralne grisine (obične, ljute, sa lanom).', img:'zdrava.jpg'},
+  {t:'Kandirani program', d:'Kandirano voće i orašasti plodovi u belgijskoj čokoladi.', img:'kandirani.jpg'},
   {t:'Riba', d:'Sveža i smrznuta riba, plodovi mora i riblji štapići.', img:'riba.jpg'}
 ];
 document.getElementById('grid').innerHTML = cards.map((c,i)=>
@@ -308,7 +308,7 @@ document.getElementById('marq').innerHTML = [...marqItems,...marqItems].map(s=>`
 
 document.getElementById('chips').innerHTML = ['Mantije','Pite','Ćevapi','Torte','Tulumbe','Hurmašice','Baklave'].map(s=>`<li>${s}</li>`).join('');
 
-const gal = [['ananas.jpg','Ananas'],['pomorandze.jpg','Pomorandže'],['banane.jpg','Banane'],['mandarine.jpg','Mandarine'],['limun.jpg','Limun'],['pite.jpg','Domaće pazarske pite'],['riba.jpg','Riba'],['smrznuto.jpg','Smrznuto voće i povrće']];
+const gal = [['peciva.jpg','Smrznuta peciva Pekare San'],['kandirani.jpg','Kandirani program u belgijskoj čokoladi'],['zdrava.jpg','Orašasti plodovi i integralne grisine'],['mlecni.jpg','Mlečni proizvodi'],['ananas.jpg','Ananas'],['pomorandze.jpg','Pomorandže'],['banane.jpg','Banane'],['mandarine.jpg','Mandarine'],['limun.jpg','Limun'],['pite.jpg','Domaće pazarske pite'],['riba.jpg','Riba'],['smrznuto.jpg','Smrznuto voće i povrće']];
 const g = document.getElementById('gal');
 g.innerHTML = gal.map(([f,a])=>`<figure><img src="img/${f}" alt="${a}" loading="lazy"></figure>`).join('');
 const step = d => g.scrollBy({left:d*(g.firstElementChild.offsetWidth+18),behavior:'smooth'});
